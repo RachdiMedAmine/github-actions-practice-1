@@ -55,7 +55,6 @@ branches:
 paths-ignore:
   - 'docs/**'
 ```
-ss
 ### Testing Your Workflow
 
 **Should Trigger:**
