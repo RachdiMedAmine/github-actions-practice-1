@@ -1,4 +1,10 @@
 name: Workflow Events
-on:
+on: [workflow_dispatch, push]
 
 jobs:
+  echo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Show Trigger Event
+        run: echo "I've been triggered by ${{ github.event_name }} event"
+
